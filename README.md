@@ -42,3 +42,5 @@ License Plate Dataset (OpenALPR or custom plate images)
  Car Classifier            | `mobilenetv2_cars.pth` 
  Plate Detector (optional) | `plate_detector.pth`   
 
+
+For the car images dataset : https://www.kaggle.com/datasets/eduardo4jesus/stanford-cars-dataset/data
